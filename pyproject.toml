@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp-excel-server"
+name = "iflow-mcp_mcp-excel-server"
 version = "1.0.4"
 description = "MCP Excel Server for Excel operations through the Model Context Protocol"
 authors = [
